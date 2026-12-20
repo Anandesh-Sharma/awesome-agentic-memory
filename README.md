@@ -219,6 +219,7 @@ Persistent memory for coding assistants (Claude Code, Copilot, Cursor) and agent
 | [ByteRover / Cipher](https://github.com/campfirein/cipher) | ~5k | Portable memory layer for coding agents (MCP) | TS |
 | [claude-mem](https://github.com/thedotmack/claude-mem) | mid | Cross-session context for coding agents | TS |
 | [Engram](https://github.com/Gentleman-Programming/engram) | mid | Agent-agnostic persistent memory (Go, SQLite FTS5, MCP) | Go |
+| [Excellent](https://www.excellent.so/facts/memory) | - | Local memory engine with no generative model or embeddings; searches agent session history over MCP. Proprietary (free), not open source. OmniMemEval: 75.88 on BEAM 100K (2nd of 16), 62.87 on BEAM 10M, 83.80 on LongMemEval-S ([results](https://github.com/MemTensor/OmniMemEval/blob/main/docs/user_memory/results.md)) | Rust |
 | [BaseAI](https://github.com/LangbaseInc/baseai) | mid | Serverless agent framework with vector memory primitive | TS |
 | [mem-agent](https://huggingface.co/driaforall/mem-agent) | model | 4B model fine-tuned for memory ops over markdown files | weights |
 
