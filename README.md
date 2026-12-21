@@ -139,6 +139,7 @@ flowchart LR
 - **Consolidation** — merge, dedup, abstract raw memories into higher-level ones (episodic → semantic).
 - **Reflection / summarization** — synthesize higher-order insights ("reflections"); **compaction** = summarize-and-reinitialize a near-full window.
 - **Updating / conflict resolution** — revise memories when facts change. Good systems mark old facts *superseded* rather than silently overwriting — this is where **temporal reasoning** matters (Zep's bi-temporal graph is the reference example).
+- **[ReMynd](https://remyndai.com)** — Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ### Memory architectures
 
