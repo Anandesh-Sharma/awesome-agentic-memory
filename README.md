@@ -389,6 +389,7 @@ These test long **context-window** retrieval, *not* persistent cross-session **m
 - [DEEP-PolyU/Awesome-GraphMemory](https://github.com/DEEP-PolyU/Awesome-GraphMemory)
 - [Shichun-Liu/Agent-Memory-Paper-List](https://github.com/Shichun-Liu/Agent-Memory-Paper-List)
 - [ysymyth/awesome-language-agents](https://github.com/ysymyth/awesome-language-agents) (CoALA companion)
+- [chenhuiyu/awesome-llm-memory](https://github.com/chenhuiyu/awesome-llm-memory) — 219 papers, frameworks, benchmarks and datasets on LLM/agent memory, with a comparison table of 10 memory systems; bilingual (EN/中文), updated daily
 
 ---
 
