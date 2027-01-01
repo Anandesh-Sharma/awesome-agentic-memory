@@ -297,6 +297,7 @@ The dimensions that actually differentiate memory systems. Use these as your eva
 
 ### Memory management & lifelong learning
 
+- **[Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction (MixUA)](https://arxiv.org/abs/2611.10439)** — Wang et al., 2026 — files each lesson under a user-agent pair, user, agent, or global scope by whom it helps and what it may disclose.
 - **[Agent Workflow Memory (AWM)](https://arxiv.org/abs/2409.07429)** — Wang et al., 2024 (ICML 2025) — induces reusable workflows from past trajectories.
 - **[Memory Sharing for LLM-based Agents](https://arxiv.org/abs/2404.09982)** — Gao & Zhang, 2024 — shared memory pool across similar agents; collective intelligence.
 - **[Think-in-Memory (TiM)](https://arxiv.org/abs/2311.08719)** — Liu et al., 2023 — store evolving "thoughts" with insert/forget/merge + LSH retrieval.
